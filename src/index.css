@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --color-ivory: #F7F3EC;
+    --color-cream: #E8E2D7;
+    --color-sage-muted: #A3B19A;
+    --color-sage-deep: #657563;
+    --color-earth: #51483F;
+  }
+
+  .dark {
+    --color-ivory: #191715;
+    --color-cream: #23201C;
+    --color-sage-muted: #A3B19A;
+    --color-sage-deep: #8FA286;
+    --color-earth: #EFEAE2;
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: var(--color-ivory);
+    color: var(--color-earth);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  h1, h2, h3, .font-serif {
+    font-family: 'Cormorant Garamond', Georgia, Cambria, 'Times New Roman', serif;
+  }
+}
+
+/* Custom utility styles */
+.font-display {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-body {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}

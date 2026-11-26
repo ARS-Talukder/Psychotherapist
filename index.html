@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clara Bennett | Online Psychotherapy</title>
+    <meta
+      name="description"
+      content="Professional and compassionate online psychotherapy and counselling practice based in London, United Kingdom. Safe, confidential psychological support for emotional wellbeing and personal growth."
+    />
+    <meta property="og:title" content="Clara Bennett | Online Psychotherapy" />
+    <meta
+      property="og:description"
+      content="Compassionate online psychological support in a safe and welcoming space. Professional counselling for adults seeking emotional wellbeing and self-understanding."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#F7F3EC" />
+
+    <!-- Google Fonts: Cormorant Garamond (Serif) & Plus Jakarta Sans (Sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F7F3EC] text-[#51483F] dark:bg-[#191715] dark:text-[#EFEAE2] font-sans antialiased transition-colors duration-300 selection:bg-[#A3B19A]/30 selection:text-[#51483F] dark:selection:text-[#EFEAE2]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
